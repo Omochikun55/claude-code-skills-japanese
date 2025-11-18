@@ -361,8 +361,8 @@ MIT License - 詳細は [LICENSE](LICENSE) ファイルを参照
 
 ## 📮 サポート & 連絡先
 
-- **Issues**: [GitHub Issues](https://github.com/YOUR_USERNAME/claude-code-skills-japanese/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/YOUR_USERNAME/claude-code-skills-japanese/discussions)
+- **Issues**: [GitHub Issues](https://github.com/Omochikun55/claude-code-skills-japanese/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/Omochikun55/claude-code-skills-japanese/discussions)
 - **ドキュメント**: 詳細ガイドは `/docs` ディレクトリを参照
 
 ---
